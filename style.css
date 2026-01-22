@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #f7f7f7;
+    color: #333;
+    
+}
+
+header {
+    background: #658c43;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    
+}
+
+
+nav {
+   position: sticky;
+    top: 0;
+    background: #b81e20;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-weight: bold;
+
+
+}
+
+nav a:hover {
+    background: #007bff;
+    border-radius: 8px;
+
+}
+
+
+section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+    border-left: 5px solid #348484;
+    padding-left: 10px;
+}
+
+.liste0 li,
+.contact li {
+    list-style: none;
+    background: #eef3ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+
+.photos img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin: 8px;
+    border-radius: 10px;
+}
+
+
+.project {
+    background: #fdeeff;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-left: 7px solid #007bff;
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.liste0 li:hover,
+.contact li:hover,
+.project:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+    background: #b81e20;
+    
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
